@@ -1,7 +1,7 @@
 # 📊 GlobalShala Ad Campaign Optimization Project
 
 ## 🚀 Overview
-This project was completed as part of the **Excelerate Data Visualization Virtual Internship**, where I collaborated with a global team of six analysts to help GlobalShala identify cost-saving opportunities in their Facebook ad campaigns for the Superhero U event.
+This project was completed as part of the **Excelerate Data Visualization Virtual Internship** (July-Aug), where I collaborated with a global team of six analysts to help GlobalShala identify cost-saving opportunities in their Facebook ad campaigns for the Superhero U event.
 
 Our mission: **Reduce wasted ad spend and improve campaign ROI** through data analysis and visualization.
 
